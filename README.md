@@ -188,6 +188,7 @@ This repository provides a comprehensive collection of research papers, benchmar
 ##### Multi-round Retrieval
 
 
+- [arXiv'26] **EviLoom: Query-Time Evidence Weaving from Multimodal Memory**. [[paper]](https://arxiv.org/abs/2612.26268)
 - [arXiv'25] **General Agentic Memory Via Deep Research**. [[paper]](https://arxiv.org/abs/2511.18423)
 - [ACL'25 Findings] **Bridging intuitive associations and deliberate recall: Empowering llm personal assistant with graph-structured long-term memory**. [[paper]](https://aclanthology.org/2025.findings-acl.901/)
 - [arXiv'25] **Rcr-router: Efficient role-aware context routing for multi-agent llm systems with structured memory**. [[paper]](https://arxiv.org/abs/2508.04903)
